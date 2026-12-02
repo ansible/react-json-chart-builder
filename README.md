@@ -1,5 +1,11 @@
 # react-json-chart-builder
 
+> **Migration notice:** The chart implementation is moving into the AWX
+> analytics workspace in `ansible/ansible-ui` at
+> `frontend/awx/analytics/chartBuilder`. The npm package remains available
+> while known consumers migrate. See [MIGRATION.md](./MIGRATION.md) for the
+> consumer map and the planned deprecation sequence.
+
 [![semantic-release](https://img.shields.io/badge/%20%20%F0%9F%93%A6%F0%9F%9A%80-semantic--release-e10079.svg)](https://github.com/semantic-release/semantic-release)
 
 **Live editor (docs and examples)**: [https://brumik.github.io/react-json-chart-builder](https://brumik.github.io/react-json-chart-builder)
